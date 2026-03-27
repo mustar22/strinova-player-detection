@@ -1,0 +1,4 @@
+runs/
+weights/
+*.pyc
+__pycache__/
