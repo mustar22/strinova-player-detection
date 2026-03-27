@@ -3,10 +3,10 @@
 > YOLOv8 real-time player detection trained on Strinova gameplay. Two model variants with TensorRT engine exports for maximum inference speed.
 
 <p align="center">
-  <img src="assets/predict_scope.jpg" width="45%" />
-  <img src="assets/predict_corridor.jpg" width="45%" />
+  <img src="assets/val_batch0_pred.webp" width="90%" />
+  <img src="assets/val_batch1_pred.webp" width="45%" />
+  <img src="assets/val_batch2_pred.webp" width="45%" />
 </p>
-
 ---
 
 ## Overview
